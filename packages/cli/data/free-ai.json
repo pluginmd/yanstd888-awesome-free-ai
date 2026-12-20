@@ -6,8 +6,8 @@
   "updated": "2026-12-20",
   "bot_checked_at": "2026-12-20T06:17:34.996Z",
   "counts": {
-    "total": 254,
-    "verified": 246,
+    "total": 255,
+    "verified": 247,
     "by_category": {
       "llm-api": 91,
       "chat": 18,
@@ -19,7 +19,7 @@
       "gpu-notebooks": 6,
       "credits": 7,
       "local": 11,
-      "agents": 19,
+      "agents": 20,
       "hosting": 6,
       "gateways": 7
     }
@@ -10076,6 +10076,76 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-20T06:16:24.617Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/firecrawl/"
+    },
+    {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "category": "agents",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "summary": "Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server.",
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "web",
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": "https://healthvietnam.com/mcp",
+        "keyless": true,
+        "models_endpoint_public": false
+      },
+      "open_source": {
+        "license": "CC-BY-4.0",
+        "repo": "https://github.com/healthvietnam/healthvietnam.com"
+      },
+      "tags": [
+        "healthcare",
+        "medical",
+        "nutrition",
+        "mcp",
+        "skills"
+      ],
+      "tos": "ok",
+      "data_use": "Browser calculators run client-side; remote MCP queries go to Health Vietnam's server without an account. Do not submit identifiable patient data.",
+      "affiliation": "none",
+      "notes": "Live MCP server exposed 12 read-only tools to a standard MCP client on 2026-12-20; the MCP README documents 5. Also ships 5 SKILL.md files and 16 web calculators in 15 languages. Submitted by the Health Vietnam team.",
+      "status": "active",
+      "last_verified": "2026-12-20",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/LICENSE",
+          "quote": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "note": "CC-BY-4.0 license covering the public repository, medical skills, and documentation.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/mcp/README.md",
+          "quote": "zero API key, zero signup, zero local build.",
+          "note": "The MCP server needs no account, card or phone.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/mcp/README.md",
+          "quote": "None required (public read-only, rate-limited)",
+          "note": "Zero-auth, read-only MCP endpoint.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://healthvietnam.com/mcp",
+          "note": "A standard MCP client connected without credentials and listed 12 read-only tools on 2026-12-20.",
+          "checked": "2026-12-20"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/health-vietnam/"
     },
     {
       "id": "langflow",

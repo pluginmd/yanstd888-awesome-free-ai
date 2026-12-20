@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 254 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-20.
+> Curated, machine-readable list of free AI services: 255 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-20.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -269,6 +269,7 @@
 - [Dify](https://awesome-free-ai.yanstd.dev/s/dify/): Open-source LLM app and agent builder; free to self-host. Verified 2026-12-16.
 - [Exa](https://awesome-free-ai.yanstd.dev/s/exa/): Free Starter plan gives $10 in credits each month plus a one-time $10 bonus. Limits: $10 credits/month plus $10 bonus; 10 QPS; 100 results/search; 50 agent concurrency. Verified 2026-12-18.
 - [Firecrawl](https://awesome-free-ai.yanstd.dev/s/firecrawl/): Free plan scrapes 1,000 pages or runs 500 searches per month with two concurrent requests. Limits: 500 searches or 1,000 pages/month; 2 concurrent requests; low rate limits. Verified 2026-12-18.
+- [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/): Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. Base URL: https://healthvietnam.com/mcp. Verified 2026-12-20.
 - [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/): Visual builder for agents and RAG apps. Verified 2026-12-16.
 - [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/): 4,000 free search queries for new users. Limits: 4,000 free queries. Verified 2026-12-18.
 - [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/): Workflow automation with AI nodes; free to self-host. Verified 2026-12-16.

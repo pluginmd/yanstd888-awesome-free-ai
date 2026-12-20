@@ -27,16 +27,25 @@ tags:
   - mcp
   - skills
 tos: ok
-data_use: Browser calculators run client-side; remote MCP queries are processed server-side without accounts so users should not submit identifiable PHI.
+data_use: Browser calculators run client-side; remote MCP queries go to Health Vietnam's server without an account. Do not submit identifiable patient data.
 affiliation: none
-notes: Exposes 5 installable SKILL.md files, 11 read-only MCP tools at https://healthvietnam.com/mcp, and 16 core web calculators across 15 directory languages. Submitted by the Health Vietnam team.
-status: unverified
-last_verified: null
+notes: Live MCP server exposed 12 read-only tools to a standard MCP client on 2026-12-20; the MCP README documents 5. Also ships 5 SKILL.md files and 16 web calculators in 15 languages. Submitted by the Health Vietnam team.
+status: active
+last_verified: '2026-12-20'
 added: '2026-12-19'
 evidence:
   - url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/LICENSE
+    quote: "Creative Commons Attribution 4.0 International (CC BY 4.0)"
     note: CC-BY-4.0 license covering the public repository, medical skills, and documentation.
-    checked: '2026-12-19'
+    checked: '2026-12-20'
   - url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/mcp/README.md
-    note: Zero-auth read-only Streamable HTTP Remote MCP endpoint documentation listing all 11 tools.
-    checked: '2026-12-19'
+    quote: "zero API key, zero signup, zero local build."
+    note: The MCP server needs no account, card or phone.
+    checked: '2026-12-20'
+  - url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/mcp/README.md
+    quote: "None required (public read-only, rate-limited)"
+    note: Zero-auth, read-only MCP endpoint.
+    checked: '2026-12-20'
+  - url: https://healthvietnam.com/mcp
+    note: A standard MCP client connected without credentials and listed 12 read-only tools on 2026-12-20.
+    checked: '2026-12-20'
