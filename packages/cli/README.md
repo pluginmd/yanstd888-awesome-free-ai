@@ -1,6 +1,6 @@
 # awesome-free-ai
 
-Search the [Awesome Free AI](https://yanstd888.github.io/awesome-free-ai/) catalog from a terminal or an MCP client.
+Search the [Awesome Free AI](https://awesome-free-ai.yanstd.dev/) catalog from a terminal or an MCP client.
 
 ```bash
 npx awesome-free-ai search "video"
